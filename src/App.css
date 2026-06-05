@@ -1,0 +1,133 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.app {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 2rem 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.767);
+}
+
+h1 {
+  font-size: 22px;
+  font-weight: 500;
+  color: #1a1a2e;
+}
+
+button {
+  background-color: #4f8ef7;
+  color: #ffffff;
+  border: none;
+  padding: 10px 28px;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+button:hover {
+  background-color: #3a72d6;
+  transform: scale(95%);
+}
+
+label {
+  font-size: 18px;
+  font-weight: 500;
+  color: #333;
+}
+
+.buttonTrue {
+  background-color: green;
+}
+
+.buttonFalse {
+  background-color: red;
+}
+
+.task:hover {
+  transform: scale(105%);
+}
+
+.taskComplete {
+  transition: all 0.5s ease;
+  background-color: rgba(172, 255, 47, 0.397);
+  border: 2px solid green;
+}
+
+ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+li {
+  border: 0px solid green;
+  background-color: azure;
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 0 5px black;
+  transition: all 0.3s ease;
+  flex-direction: column;
+  gap: 10px;
+  width: 350px;
+}
+
+.unvisible {
+  display: none;
+}
+
+.blockButtons {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  background-color: azure;
+  box-shadow: 0 0 5px rgb(0, 0, 0);
+  width: 350px;
+  height: 30px;
+  border-radius: 10px;
+  border: 0cap solid #000000;
+  padding: 5px;
+}
+
+.inputBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+hr {
+color: #000000;
+width: 100%;
+}
+
+textarea {
+  background-color: azure;
+  box-shadow: 0 0 5px rgb(0, 0, 0);
+  width: 100%;
+  height: 30px;
+  border-radius: 10px;
+  border: 0cap solid #000000;
+  padding: 5px;
+}
